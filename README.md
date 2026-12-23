@@ -1,6 +1,8 @@
 # Kelana
 
-**Buka demo:** https://yonaa.github.io/kelana/
+Perkenalan: https://yonaa.github.io/kelana/
+
+Demo: https://yonaa.github.io/kelana/demo/
 
 Ujian kompetensi keliling untuk perusahaan dengan banyak depot. Perangkat ujian dikirim ke lokasi, dan ujian tetap jalan saat internet putus. Gaya TB, gelap dan terang. Perusahaan, orang, dan nilainya fiktif; soalnya ditulis untuk demo ini.
 
@@ -14,4 +16,4 @@ Ujian kompetensi keliling untuk perusahaan dengan banyak depot. Perangkat ujian 
 
 Garis peta dari Natural Earth (domain publik).
 
-`./build.sh` menggabungkan `src/` menjadi `index.html`. Uji: `node smoke.js` dan `node smoke-density.js` (atur `JSDOM_PATH`).
+`./build.sh` menggabungkan `src/` menjadi `demo/index.html`. Uji: `node smoke.js` dan `node smoke-density.js` (atur `JSDOM_PATH`).
