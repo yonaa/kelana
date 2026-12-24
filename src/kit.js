@@ -26,7 +26,7 @@ const applyTheme = () => document.body.classList.toggle('light', S.theme === 'li
 const load = (key, seed, valid) => { try { const s = JSON.parse(localStorage.getItem(key)); if (s?.v === 1 && valid(s)) return s; } catch (e) { } return seed(); };
 const keep = key => { try { localStorage.setItem(key, JSON.stringify(S)); } catch (e) { } };
 // every change goes through here: save, redraw, and offer undo
-const edit = (m, f) => { const was = JSON.stringify(S); f(); save(); draw(); toast(m, () => { S = JSON.parse(was); save(); draw(); }); };
+const edit = (m, f) => { const was = JSON.stringify(S); f(); note(m); save(); draw(); toast(m, () => { S = JSON.parse(was); save(); draw(); }); };
 const baseActs = (seed) => ({
   pop: () => { pop = !pop; top_(); }, theme: b => { S.theme = b.dataset.k; pop = null; save(); applyTheme(); top_(); }, undo: () => { undoF?.(); undoF = null; $('#toast').hidden = true; }, shut,
   reset: () => { pop = null; const was = JSON.stringify(S), th = S.theme; S = { ...seed(), theme: th }; save(); location.hash = 'home'; draw(); toast('Contoh awal dikembalikan', () => { S = JSON.parse(was); save(); draw(); }); },

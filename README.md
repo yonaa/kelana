@@ -12,7 +12,8 @@ Ujian kompetensi keliling untuk perusahaan dengan banyak depot. Perangkat ujian 
 - **Ujian:** masuk dengan token, waktu berjalan, tandai ragu, dan lanjut dari soal terakhir kalau laptop mati.
 - **Sinkronisasi:** ambil data sebelum berangkat, lanjutkan yang terputus, kirim hasil, dan pilih versi saat ada perubahan bertabrakan.
 - **Hasil:** sebaran nilai, bagian terlemah, soal yang membingungkan, ujian ulangan, dan unduh CSV. Semua dihitung dari jawaban.
-- **Batas demo:** tidak ada server. Internet putus hanya ditirukan, data tersimpan di browser, dan kunci jawaban ada di halaman. Jangan dipakai untuk ujian sungguhan.
+- **Pengguna:** akun, empat peran, hak per menu (tidak ada, melihat, mengubah), persetujuan akun baru, dan riwayat. Haknya berlaku di setiap halaman dan tombol. Coba lewat menu nama di kanan atas, "Lihat sebagai".
+- **Batas demo:** hak hanya dijaga di browser, bukan di server. tidak ada server. Internet putus hanya ditirukan, data tersimpan di browser, dan kunci jawaban ada di halaman. Jangan dipakai untuk ujian sungguhan.
 
 Garis peta dari Natural Earth (domain publik).
 
